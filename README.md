@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Saurav Singh Garia
 
-🚀 **Full-Stack Software Developer** with **3+ years of experience** building scalable, high-performance web applications and AI-powered platforms.
+🚀 **Full-Stack Software Developer** with **4+ years of experience** building scalable, high-performance web applications and AI-powered platforms.
 
 I specialize in **JavaScript & TypeScript ecosystems**, modern frontend frameworks, backend system design, and **AI/LLM integrations**. I enjoy architecting systems that scale, optimizing performance, and shipping production-ready products.
 
